@@ -1,0 +1,103 @@
+{
+  "username": "deepakp-tech",
+  "name": "Deepak Panigrahi",
+  "role": "AI Engineer and Data Scientist",
+  "location": "NIT Rourkela, Odisha",
+
+  "photo": {
+    "file": "profile/assets/photo.png",
+    "side": "right",
+    "crop": { "x": 0.235, "y": 0.02, "size": 0.6 },
+    "grid": 56,
+    "halftone": true,
+    "enhance": true,
+    "backgroundTolerance": 42
+  },
+
+  "about": [
+    { "message": "building a multi-agent travel planner", "date": "" },
+    { "message": "exploring AI/ML, data analysis and product management", "date": "" }
+  ],
+
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "SQL Server", "icon": "line:database" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Power BI", "icon": "line:barchart" },
+    { "name": "pandas", "icon": "pandas" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "Jupyter", "icon": "jupyter" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "SQL", "icon": "line:table" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "LangGraph", "icon": "langgraph" },
+    { "name": "LangSmith", "icon": "line:nodes" },
+    { "name": "Langfuse", "icon": "line:pulse" },
+    { "name": "CrewAI", "icon": "crewai" },
+    { "name": "Claude Code", "icon": "claude" },
+    { "name": "Notion", "icon": "notion" },
+    { "name": "Jira", "icon": "jira" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Streamlit", "icon": "streamlit" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+
+  "projects": [
+    {
+      "repo": "NIT-ROURKELA-AI-assistant",
+      "title": "NIT Rourkela AI assistant",
+      "url": "https://github.com/deepakp-tech/NIT-ROURKELA-AI-assistant",
+      "description": "A stateful RAG assistant built with LangGraph, Gemini and Streamlit, with SQLite memory, local document and image retrieval, and live web search.",
+      "language": "Python",
+      "tags": ["LangGraph", "RAG", "Streamlit", "SQLite"]
+    },
+    {
+      "repo": "Multi-Agent-Travel-Planning-System-",
+      "title": "Sahayatri",
+      "url": "https://github.com/deepakp-tech/Multi-Agent-Travel-Planning-System-",
+      "description": "A multi-agent travel planning system: agents work together to research, plan and assemble a trip itinerary.",
+      "language": "Python",
+      "tags": ["Multi-agent", "LLM", "Planning"]
+    },
+    {
+      "repo": "Churn-Prediction-Customer-Lifetime-Value-Modeling",
+      "title": "Churn prediction and customer lifetime value",
+      "url": "https://github.com/deepakp-tech/Churn-Prediction-Customer-Lifetime-Value-Modeling",
+      "description": "RFM segmentation, churn prediction (logistic regression vs XGBoost with SHAP) and BG/NBD + Gamma-Gamma lifetime value, with a Streamlit dashboard.",
+      "language": "Jupyter Notebook",
+      "tags": ["XGBoost", "SHAP", "LTV", "Streamlit"]
+    }
+  ],
+
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/deepakp-tech", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/deepak--panigrahi/", "icon": "line:linkedin" },
+    { "label": "Email", "url": "mailto:deepakpanigrahi.work@gmail.com", "icon": "line:mail" }
+  ],
+
+  "languages": {
+    "exclude": [],
+    "top": 5
+  },
+
+  "colors": {
+    "light": {
+      "background": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "levels": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "background": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "levels": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
